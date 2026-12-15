@@ -10,7 +10,6 @@
 
 <body class="bg-zinc-50 text-zinc-900 font-sans">
     <header class="bg-zinc-50 text-zinc-900 font-sans">
-        <!-- En-tête et navigation (Flexbox) -->
         <header class="bg-white border-b border-zinc-200">
             <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
                 <a href="accueil.html" class="text-xl font-bold text-vert focus:outline-none focus:underline">
@@ -20,8 +19,7 @@
                     <a href="accueil.html" class="text-zinc-700 hover:text-vert focus:text-vert focus:outline-none">
                         Accueil
                     </a>
-                    <a href="lieux.html"
-                        class="text-vert underline underline-offset-4 focus:outline-none focus:ring-2 focus:ring-vert rounded px-1">
+                    <a href="lieux.html" class="text-vert underline underline-offset-4 focus:outline-none focus:ring-2 focus:ring-vert rounded px-1">
                         Liste des lieux
                     </a>
                     <a href="proposer.html" class="btn-primary">
@@ -30,6 +28,46 @@
                 </nav>
             </div>
         </header>
+        <section class="max-w-6xl mx-auto px-4 pt-10 pb-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+                <div>
+                    <p class="inline-block bg-jaune text-zinc-900 text-xs font-bold px-3 py-1 rounded-full mb-3">
+                        6 lieux disponibles
+                    </p>
+                    <h1 class="text-2xl sm:text-4xl font-bold text-zinc-900">
+                        Liste des lieux à Dakar
+                    </h1>
+                    <p class="text-zinc-600 text-sm sm:text-base mt-2">
+                        Parcourez les lieux culturels, sites naturels et espaces de loisirs de la région de Dakar.
+                    </p>
+                </div>
+                <a href="proposer.html" class="btn-secondary self-start md:self-auto">
+                    + Proposer un lieu
+                </a>
+            </div>
+
+            <div class="bg-white border border-zinc-200 rounded-xl p-4 flex flex-col gap-4">
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <label for="recherche-lieu" class="sr-only">Rechercher un lieu par nom</label>
+                    <input id="recherche-lieu" type="search" placeholder="Rechercher un lieu par nom (ex. Gorée, Mamelles, Hann...)" class="w-full px-4 py-2.5 rounded-lg border border-zinc-300 text-sm text-zinc-900 placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-vert" />
+                </div>
+
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" class="px-4 py-2 rounded-full text-sm font-medium bg-vert text-white focus:outline-none focus:ring-2 focus:ring-vert focus:ring-offset-2">
+                        Tous
+                    </button>
+                    <button type="button" class="px-4 py-2 rounded-full text-sm font-medium border border-zinc-300 bg-white text-zinc-700 hover:border-vert hover:text-vert focus:outline-none focus:ring-2 focus:ring-vert focus:ring-offset-2 transition-colors">
+                        Culturel
+                    </button>
+                    <button type="button" class="px-4 py-2 rounded-full text-sm font-medium border border-zinc-300 bg-white text-zinc-700 hover:border-vert hover:text-vert focus:outline-none focus:ring-2 focus:ring-vert focus:ring-offset-2 transition-colors">
+                        Site naturel
+                    </button>
+                    <button type="button" class="px-4 py-2 rounded-full text-sm font-medium border border-zinc-300 bg-white text-zinc-700 hover:border-vert hover:text-vert focus:outline-none focus:ring-2 focus:ring-vert focus:ring-offset-2 transition-colors">
+                        Loisirs
+                    </button>
+                </div>
+            </div>
+        </section>
 </body>
 
 </html>
