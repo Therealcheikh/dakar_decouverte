@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vert: #00853f;
+  --color-jaune: #fdef42;
+  --color-rouge: #e31b23;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center bg-vert text-white font-medium text-sm px-5 py-2.5 rounded-lg
+           hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-vert focus:ring-offset-2 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center bg-white text-zinc-800 font-medium text-sm px-5 py-2.5 rounded-lg border border-zinc-300
+           hover:bg-zinc-100 focus:outline-none focus:ring-2 focus:ring-vert focus:ring-offset-2 transition-colors;
+  }
+
+  .champ-formulaire {
+    @apply w-full px-4 py-2.5 rounded-lg border border-zinc-300 bg-white text-sm text-zinc-900
+           placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-vert focus:border-vert transition-colors;
+  }
+}
